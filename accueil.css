@@ -1,0 +1,72 @@
+/* Style du bloc principal */
+.container {
+    width: 60%;
+    margin: 20px auto;
+    background-color: #dcffe2;
+    padding: 20px;
+    border: solid;
+    border-radius: 8px;
+    border-color: #88c088;
+    background-image: url("../TEPLAN/images/plante_fond.png");
+    background-repeat: no-repeat;
+}
+
+/* Style du titre */
+header {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+/* Taille et couleur du titre */
+header h1 {
+    font-size: 2em;
+    color: black;
+    font-size: 220%;
+}
+
+/* Style du texte principal */
+main {
+    width: 60%;
+    float: left;
+}
+ 
+/* Style du bloc horaire et contact */
+aside {
+    width: 28%;
+    background-color: #88c088;
+    padding: 15px;
+    border: solid;
+    border-radius: 8px;
+    border-color: darkgreen;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    float: right;
+    position: relative;
+    left: 150px;
+    bottom: 100px;
+}
+
+/* Style du pied de page */
+footer {
+    text-indent: 25%;
+    margin-top: 150px;
+    clear: both;
+    background-color: #bfffc4;
+    padding: 20px;
+    line-height: 0.1em;
+    font-size: 110%;
+}
+
+/* Style des pots cliquable */
+.pots {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    position: relative;
+    justify-content: center;
+    margin-top: 10px;
+    scale: 40%;
+    bottom: 310px;
+    left: 200px;
+}

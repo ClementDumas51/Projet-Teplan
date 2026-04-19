@@ -1,0 +1,85 @@
+/* Style du bloc principal */
+.container {
+    width: 60%;
+    margin: 20px auto;
+    background-color: #dcffe2;
+    padding: 20px;
+    border: solid;
+    border-radius: 8px;
+    border-color: #88c088;
+}
+
+/* Style du titre*/
+header {
+    text-align: left;
+    margin-bottom: 20px;
+    color: #5a8a5a;
+}
+    
+/* Style de la barre de "scroll" */
+.scroll {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    overflow-y: auto;
+    max-height: 70vh; 
+    padding: 10px;
+    gap: 15px;
+}
+
+/* Style du bloc contenant la liste des plantes */
+.container1 {
+    display: inline-block;
+    width: 200px;
+    text-align: center;
+    margin: 15px 0;
+    vertical-align: top;
+}
+
+/* alignement des plantes */
+.plantes {
+    background-color: #fff;
+    border: 2px solid #5a8a5a;
+    border-radius: 5px;
+    width: 100%;
+    height: 200px;
+
+}
+
+/* Style des images de plantes */
+.plantes img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Style du nom sous la plante */
+.nom {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* Style du pied de page */
+footer {
+    text-indent: 25%;
+    clear: both;
+    background-color: #bfffc4;
+    padding: 20px;
+    line-height: 0.1em;
+    font-size: 110%;
+}
+
+/* Style des pots cliquable */
+.pots {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    position: relative;
+    justify-content: center;
+    margin-top: 10px;
+    scale: 40%;
+    bottom: 310px;
+    left: 200px;
+}
+
+
